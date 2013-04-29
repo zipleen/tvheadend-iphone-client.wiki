@@ -1,4 +1,4 @@
-Thanks for trying my app. I hope you like it and find it useful! Consider [supporting me](https://github.com/zipleen/tvheadend-iphone-client/wiki/Support-Me) in order to keep this project free and alive. 
+Thanks for trying my app. I hope you like it and find it useful! Consider [supporting me](https://github.com/zipleen/tvheadend-iphone-client/wiki/Support-Me) ( or [TVHeadend](https://tvheadend.org/projects/tvheadend) ) in order to keep this project free and alive. 
 
 ####FAQ
 
