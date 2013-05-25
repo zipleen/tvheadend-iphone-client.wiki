@@ -13,7 +13,7 @@ The app relies on real-time data it retrieves from the TVHeadend server allowing
 * check alternative times for any show scheduled, 
 * view the log / status of the server. 
 
-It's been tested with TVHeadend version 3.2 - 3.5.
+It's been tested with TVHeadend version 3.4 - 3.5.
 
 ## Wiki Pages
 
