@@ -21,11 +21,17 @@ Get the code:
     cp gas-preprocessor.pl /usr/local/bin
     sudo chmod 777 /usr/local/bin/gas-preprocessor.pl 
 
-After the compilation is finished, drag the following files from kxmovie/kxmovie to the project
+After the compilation is finished, drag the following files from kxmovie/kxmovie/output to the project
 - KxMovieViewController.h
 - kxmovie.bundle 
+- libavcodec.a , libavformat.a, libavutil.a, libkxmovie.a, libswresample.a, libswscale.a ( all lib*.a )
 
-Go to Project / Target TvhClient / Build Phases , in the Link Binary With Libraries add all the .a files in kxmovie/output
+Go to Project / Target TvhClient / Build Phases - Link Binary With Libraries and verify that the libraries from kxmovie/output were added. Also add the following frameworks:
+- OpenGLES.framework
+- Accelerate.framework
+- AudioToolbox.framework
+- CoreAudio.framework
+- MediaPlayer.framework
 
 Uncoment #define KXMOVIE in TVHPlayStreamHelpController.m
 
