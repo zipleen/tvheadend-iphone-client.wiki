@@ -32,6 +32,7 @@ Go to Project / Target TvhClient / Build Phases - Link Binary With Libraries and
 - AudioToolbox.framework
 - CoreAudio.framework
 - MediaPlayer.framework
+- libiconv.dylib
 
 Uncoment #define KXMOVIE in TVHPlayStreamHelpController.m
 
