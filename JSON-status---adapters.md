@@ -97,3 +97,32 @@ GET /tv/adapter
       }
     ] }
 ```
+
+GET /dvb/satconf/_dev_dvb_adapter0_Conexant_CX24117_CX24132
+```
+{"entries": [{"identifier": "1","name": "Port 0 -"},{"identifier": "4","name": "Port 2 -"},{"identifier": "3","name": "Port 1 -"}]}
+```
+
+POST /dvb/muxes/_dev_dvb_adapter0_Conexant_CX24117_CX24132
+op	get
+```
+{
+    "entries": [
+        {
+            "adapterId": "_dev_dvb_adapter0_Conexant_CX24117_CX24132",
+            "id": "_dev_dvb_adapter0_Conexant_CX24117_CX2413212476000_H",
+            "enabled": 1,
+            "network": " Satelite",
+            "freq": "10,076,000 kHz",
+            "mod": "27500 kBaud, SYS_DVBS, QPSK",
+            "fe_status": "Ok",
+            "pol": "Horizontal",
+            "satconf": "3",
+            "muxid": 42,
+            "onid": 54,
+            "quality": 100
+        },
+        
+    ]
+}
+```
