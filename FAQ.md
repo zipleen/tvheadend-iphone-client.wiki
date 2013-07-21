@@ -1,7 +1,5 @@
-
 ## Coming features
 
-- iPad interface
 - SSH Port forwarding
 - Editing recordings
 - Fixing AutoRec editing (missing some fields there)
