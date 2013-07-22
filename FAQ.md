@@ -46,8 +46,7 @@ Download VLC from the App Store and open the stream with it!
 
 There's also an option to use the new alpha transcoding feature from TVHeadend to stream H264/AAC MPEG-TS, compatible with iOS. Check [Tvheadend transcoding](https://github.com/zipleen/tvheadend-iphone-client/wiki/Tvheadend-Transcoding) for more info.
 
-In the future there could be a possibility to add VLC into the app, in order to software decode the stream. Although AC3 won't be available in the US due to patent issues.
-
+In the future, there could be a possibility to add VLC into TvhClient, in order to software decode the stream. Although AC3 won't be available in the US due to patent issues.
 
 > Please read the next section to understand why software decoding with any App from the App Store is not optimal. The only optimal solution is to use the transcoding feature.
 
@@ -56,7 +55,7 @@ DVB streaming is mainly MPEG2 streams for SD channels and MPEG4 is used for some
 In order to add video streaming, software decoding is the only solution - normally using the ffmpeg library, but it has a lot of drawbacks:
 - software only decoding of MPEG2 streams (your iOS device battery will drain)
 - software only for MPEG4 - because tvheadend uses a mkv or TS container, this could (possible) be overcome
-- need to pay royalties for AC3
+- need to pay royalties for AC3 (US)
 - need to pay royalties for MPEG2
 - it's slow, buggy (hangs a lot - only the latest iPad has the processing power needed to handle software decoding) and it's not polished enough
 
