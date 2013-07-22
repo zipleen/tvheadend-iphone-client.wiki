@@ -42,6 +42,15 @@ Because that's not complete yet. You can add a recording by choosing the program
 
 ## Video Streaming
 
+Download VLC from the App Store and open the stream with it!
+
+There's also an option to use the new alpha transcoding feature from TVHeadend to stream H264/AAC MPEG-TS, compatible with iOS. Check [Tvheadend transcoding](https://github.com/zipleen/tvheadend-iphone-client/wiki/Tvheadend-Transcoding) for more info.
+
+In the future there could be a possibility to add VLC into the app, in order to software decode the stream. Although AC3 won't be available in the US due to patent issues.
+
+
+> Please read the next section to understand why software decoding with any App from the App Store is not optimal. The only optimal solution is to use the transcoding feature.
+
 DVB streaming is mainly MPEG2 streams for SD channels and MPEG4 is used for some HD Video streaming, although the audio codec could be MPEG2, AAC or AC3. The iOS devices have limitations that only allow them to hardware decode a MP4 stream which complies with device specifications. TVHeadend serves a TS or MKV stream, which the iOS can't handle natively.
 
 In order to add video streaming, software decoding is the only solution - normally using the ffmpeg library, but it has a lot of drawbacks:
