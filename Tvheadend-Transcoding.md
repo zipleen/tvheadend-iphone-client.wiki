@@ -26,4 +26,4 @@ save and exit.
 
 Now you need to restart TVHeadend service. In ubuntu ```# service tvheadend restart```, or whatever you do to start TVHeadend.
 
-This is all that you need to do! However do bear in mind that transcoding is still experimental, I've received reports of memory leaks and crashes. Also, there's something wrong with AAC streams.
+This is all that you need to do! However do bear in mind that transcoding is still experimental, I've received reports of memory leaks and crashes. Also, there's something wrong with channels that use AAC streams, it seems AAC passthrough isn't working.
