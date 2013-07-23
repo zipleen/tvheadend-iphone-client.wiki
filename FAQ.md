@@ -50,11 +50,10 @@ In the future, there could be a possibility to add VLC into TvhClient, in order 
 
 > Please read the next section to understand why software decoding with any App from the App Store is not optimal. The only optimal solution is to use the transcoding feature.
 
-DVB streaming is mainly MPEG2 streams for SD channels and MPEG4 is used for some HD Video streaming, although the audio codec could be MPEG2, AAC or AC3. The iOS devices have limitations that only allow them to hardware decode a MP4 stream which complies with device specifications. TVHeadend serves a TS or MKV stream, which the iOS can't handle natively.
+DVB streaming is mainly MPEG2 streams for SD channels and MPEG4 is used for some HD Video streaming, although the audio codec could be MPEG2, AAC or AC3. The iOS devices have limitations that only allow them to hardware decode a MP4 stream which complies with device specifications. 
 
 In order to add video streaming, software decoding is the only solution - normally using the ffmpeg library, but it has a lot of drawbacks:
 - software only decoding of MPEG2 streams (your iOS device battery will drain)
-- software only for MPEG4 - because tvheadend uses a mkv or TS container, this could (possible) be overcome
 - need to pay royalties for AC3 (US)
 - need to pay royalties for MPEG2
 - it's slow, buggy (hangs a lot - only the latest iPad has the processing power needed to handle software decoding) and it's not polished enough
