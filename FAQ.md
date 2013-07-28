@@ -17,7 +17,7 @@ If you find a player that you want added to the list, you can [add an issue](htt
 
 See the question above this one.
 
-## What is Auto Start Polling / Why is the spinning network icon always active ?
+## What is Auto Start Polling ?
 
 In short, keep this option enabled. If you disable it, you'll loose all refreshing of data, status and log. Although the network activity is always "enabled", there's not much network connectivity going around, expect that there's a connection always established.
 
