@@ -9,7 +9,7 @@
 
 Every player that supports starting a stream via URL is supported. For that you just need to find what is the URL that's registered in iOS for that program and fill "Custom Player Prefix" in Settings menu. 
 
-As an example, Buzz Player uses the prefix buzzplayer://url , so you would add "buzzplayer" to the Custom Player Prefix. 
+As an example, VLC uses the prefix vlc://url , so you would add "vlc" to the Custom Player Prefix. 
 
 If you find a player that you want added to the list, you can [add an issue](https://github.com/zipleen/tvheadend-iphone-client/issues) specifying the player name and prefix. If you don't know the prefix, you need to find it first before submitting the issue and test it with "Custom Player Prefix". 
 
@@ -39,6 +39,12 @@ Some statistics are sent to Analytics regarding the usage of the app, if you don
 ## Why can't I edit my recordings / why does editing an AutoRec entry not allow me edit every field?
 
 Because that's not complete yet. You can add a recording by choosing the program and clicking on Record. You can also delete recordings, however you still can't edit them.
+
+## Tvheadend User Permissions
+
+Be sure to use a user which has ALL permissions enabled in Tvheadend!
+
+Because TvhClient uses the web interface to access tvheadend's info, you need to use a user which has "Web Interface" - be sure to have that enabled. In order to see the Status and Log you'll also need "Admin" permissions, and to use recordings you need "Video Recorder" permissions. The only missing is "Streaming" which you also need to view the streams in vlc, thus the requirement of having all the permissions enabled for tvhclient's user. 
 
 ## Video Streaming
 
