@@ -14,11 +14,6 @@ sudo aptitude install build-essential git pkg-config libssl-dev bzip2 wget libav
 ```
 # git clone https://github.com/tvheadend/tvheadend.git
 # cd tvheadend
-# git checkout 12e542b
-You can also try the latest master, although in a few weeks there's going to be a major re-write which will probably break things - after all, this is the unstable branch.
-# nano src/plumbing/transcoding.c  , 
-now go to line 114, to the one that says "uint32_t transcoding_enabled = 0;" and change 0 to 1. 
-save and exit.
 # ./configure --prefix=/usr --enable-libav
 # make
 # sudo make install
@@ -26,7 +21,7 @@ save and exit.
 
 Now you need to restart TVHeadend service. In ubuntu ```# service tvheadend restart```, or whatever you do to start TVHeadend.
 
-This is all that you need to do! 
+You need to go to Configuration -> General and "Enable transcoding"
 
 ## Problems
 
