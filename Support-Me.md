@@ -4,5 +4,4 @@ I made the commitment to release this app as an open source app and as a free ap
 
 If you want to help me keep this app in the App Store (and that incurs costs to Apple), please donate via PayPal 
 
-[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NA9MHNTAS25NA)
-
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6DBJWV5LP36A)
