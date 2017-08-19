@@ -1,21 +1,40 @@
 ## Coming features
 
-- SSH Port forwarding
 - Editing recordings
 - Fixing AutoRec editing (missing some fields there)
 - Visual EPG
 
+## Video Playback
+
+VLC 2.2.2 is built-in as the "Internal Player". 
+
+You can download the latest version of VLC from the App Store and select it, if you want to use the latest version instead of the built-in one.
+
+## Video Streaming Transcoding
+
+If you want to transcode using the latest tvheadend 4.x you need to do a small hack, until tvhclient supports it natively. 
+
+Create a user in tvheadend and set the transcoding profile that you want for that user. Once this is done, you just need to create an additional server, with the same details but with that specific user and name it differently. You'll be able to swap servers between the "normal" user and the "transcoded user", thus achieving transcoding without any major problems.
+
+The native Transcoding support is only for tvheadend version 3.5. It's very old and support will be removed eventually.
+
+## Tvheadend User Permissions
+
+Be sure to use a user which has ALL permissions enabled in Tvheadend!
+
+Because TvhClient uses the web interface to access tvheadend's info, you need to use a user which has "Web Interface" - be sure to have that enabled. In order to see the Status and Log you'll also need "Admin" permissions, and to use recordings you need "Video Recorder" permissions. The only missing is "Streaming" which you also need to view the streams in vlc, thus the requirement of having all the permissions enabled for tvhclient's user. 
+
+If you don't want to have admin permissions, you can set the "User is admin" off, in the settings of each server connection.
+
 ## 'XYZ' video player does not show up on the player list
 
-Every player that supports starting a stream via URL is supported. For that you just need to find what is the URL that's registered in iOS for that program and fill "Custom Player Prefix" in Settings menu. 
+Unfortunately, in the latest iOS releases, apps need to register what url prefixes they're going to call. The custom player prefix is now irrelevant and thus has been removed.
 
-As an example, VLC uses the prefix vlc://url , so you would add "vlc" to the Custom Player Prefix. 
-
-If you find a player that you want added to the list, you can [add an issue](https://github.com/zipleen/tvheadend-iphone-client/issues) specifying the player name and prefix. If you don't know the prefix, you need to find it first before submitting the issue and test it with "Custom Player Prefix". 
+However, if you find a player that you want added to the list, you can [add an issue](https://github.com/zipleen/tvheadend-iphone-client/issues) specifying the player name and prefix. If you don't know the prefix, you need to find it first before submitting the issue and test it with "Custom Player Prefix". 
 
 ## What is Custom Player URL
 
-See the question above this one.
+Unfortunately, in the latest iOS releases apps need to register what url prefixes they're going to call. The custom player prefix is now irrelevant and it has been removed.
 
 ## What is Auto Start Polling ?
 
@@ -38,32 +57,5 @@ Some statistics are sent to Analytics regarding the usage of the app, if you don
 
 ## Why can't I edit my recordings / why does editing an AutoRec entry not allow me edit every field?
 
-Because that's not complete yet. You can add a recording by choosing the program and clicking on Record. You can also delete recordings, however you still can't edit them.
+Because that's not completed yet. You can add a recording by choosing the program and clicking on Record. You can also delete recordings, however you still can't edit them.
 
-## Tvheadend User Permissions
-
-Be sure to use a user which has ALL permissions enabled in Tvheadend!
-
-Because TvhClient uses the web interface to access tvheadend's info, you need to use a user which has "Web Interface" - be sure to have that enabled. In order to see the Status and Log you'll also need "Admin" permissions, and to use recordings you need "Video Recorder" permissions. The only missing is "Streaming" which you also need to view the streams in vlc, thus the requirement of having all the permissions enabled for tvhclient's user. 
-
-## Video Streaming
-
-Download VLC from the App Store and open the stream with it!
-
-There's also an option to use the new alpha transcoding feature from TVHeadend to stream H264/AAC MPEG-TS, compatible with iOS. Check [Tvheadend transcoding](https://github.com/zipleen/tvheadend-iphone-client/wiki/Tvheadend-Transcoding) for more info.
-
-In the future, there could be a possibility to add VLC into TvhClient, in order to software decode the stream. Although AC3 won't be available in the US due to patent issues.
-
-> Please read the next section to understand why software decoding with any App from the App Store is not optimal. The only optimal solution is to use the transcoding feature.
-
-DVB streaming is mainly MPEG2 streams for SD channels and MPEG4 is used for some HD Video streaming, although the audio codec could be MPEG2, AAC or AC3. The iOS devices have limitations that only allow them to hardware decode a MP4 stream which complies with device specifications. 
-
-In order to add video streaming, software decoding is the only solution - normally using the ffmpeg library, but it has a lot of drawbacks:
-- software only decoding of MPEG2 streams (your iOS device battery will drain)
-- need to pay royalties for AC3 (US)
-- need to pay royalties for MPEG2
-- it's slow, buggy (hangs a lot - only the latest iPad has the processing power needed to handle software decoding) and it's not polished enough
-
-For this reasons, I won't include ffmpeg in the app. You can experiment adding ffmpeg to the app, see some instructions in the wiki https://github.com/zipleen/tvheadend-iphone-client/wiki/Kxmovie
-
-However, there's been some work on TVHeadend to implement a transcoding feature. With transcoding, it could be possible to transcode the stream to an iOS capable stream - the stream would be directly supported by the system and hardware decoded.
