@@ -10,11 +10,11 @@ VLC 2.2.2 is built-in as the "Internal Player".
 
 You can download the latest version of VLC from the App Store and select it, if you want to use the latest version instead of the built-in one.
 
-## Video Streaming Transcoding
+## Video Streaming Transcoding Support
 
 If you want to transcode using the latest tvheadend 4.x you need to do a small hack, until tvhclient supports it natively. 
 
-Create a user in tvheadend and set the transcoding profile that you want for that user. Once this is done, you just need to create an additional server, with the same details but with that specific user and name it differently. You'll be able to swap servers between the "normal" user and the "transcoded user", thus achieving transcoding without any major problems.
+Create a user in tvheadend and set the transcoding profile that you want for that user. In TvhClient, create an additional server with the new user with transcoding and choose a new name for the server. You'll be able to swap servers between the "normal" user and the "transcoded user", thus achieving transcoding without any setbacks.
 
 The native Transcoding support is only for tvheadend version 3.5. It's very old and support will be removed eventually.
 
