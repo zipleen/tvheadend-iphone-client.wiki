@@ -1,22 +1,23 @@
 ## Coming features
 
-- Editing recordings
 - Fixing AutoRec editing (missing some fields there)
-- Visual EPG
+- Visual EPG (still in beta, usage of this screen seems very low so far)
 
 ## Video Playback
 
-VLC 2.2.2 is built-in as the "Internal Player". 
+VLCKit 3.0.0aXX (as of writing, VLC 2.8.6) is built-in as the "Internal Player". TvhClient will try to keep up with the latest stable VLCKit version as soon as it's deemed stable.
 
 You can download the latest version of VLC from the App Store and select it, if you want to use the latest version instead of the built-in one.
 
+## Timeshift support (both iOS and Apple TV versions)
+
+I'm sorry to say, but timeshift is not available in tvhclient. This is due to TvhClient using internally VLC, and VLC only supports HTTP streaming from tvheadend. The only way to support timeshift in Tvheadend is to use HTSP, the binary protocol custom made for tvheadend, which VLC does not support. 
+
+In order to support timeshift, one of those two options will need to change. Whenever that does, timeshift will come to TvhClient.
+
 ## Video Streaming Transcoding Support
 
-If you want to transcode using the latest tvheadend 4.x you need to do a small hack, until tvhclient supports it natively. 
-
-Create a user in tvheadend and set the transcoding profile that you want for that user. In TvhClient, create an additional server with the new user with transcoding and choose a new name for the server. You'll be able to swap servers between the "normal" user and the "transcoded user", thus achieving transcoding without any setbacks.
-
-The native Transcoding support is only for tvheadend version 3.5. It's very old and support will be removed eventually.
+TvhClient 3.x supports choosing which streaming profile you want to view in. Transcoding support for tvheadend versions 3.5.xx is now completely removed (you should have upgraded to tvheadend 4.x by now anyway).
 
 ## Tvheadend User Permissions
 
@@ -31,10 +32,6 @@ If you don't want to have admin permissions, you can set the "User is admin" off
 Unfortunately, in the latest iOS releases, apps need to register what url prefixes they're going to call. The custom player prefix is now irrelevant and thus has been removed.
 
 However, if you find a player that you want added to the list, you can [add an issue](https://github.com/zipleen/tvheadend-iphone-client/issues) specifying the player name and prefix. If you don't know the prefix, you need to find it first before submitting the issue and test it with "Custom Player Prefix". 
-
-## What is Custom Player URL
-
-Unfortunately, in the latest iOS releases apps need to register what url prefixes they're going to call. The custom player prefix is now irrelevant and it has been removed.
 
 ## What is Auto Start Polling ?
 
@@ -54,8 +51,4 @@ If you turn this option off, you'll loose all of this refreshing - but you won't
 ## What is Anonymous Statistics
 
 Some statistics are sent to Analytics regarding the usage of the app, if you don't want this enable you can turn this option off. The statistics that are being sent are: generic device information, time taken for getting network data, screens used. No personal data is ever transmitted. You can see what type of statistics are being collected by examining the source code.
-
-## Why can't I edit my recordings / why does editing an AutoRec entry not allow me edit every field?
-
-Because that's not completed yet. You can add a recording by choosing the program and clicking on Record. You can also delete recordings, however you still can't edit them.
 
