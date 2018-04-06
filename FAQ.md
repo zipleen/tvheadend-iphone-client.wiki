@@ -1,14 +1,3 @@
-## Coming features
-
-- Fixing AutoRec editing (missing some fields there)
-- Visual EPG (still in beta, usage of this screen seems very low so far)
-
-## Video Playback
-
-VLCKit 3.0.2 (as of writing, VLC 3.0.2) is built-in as the "Internal Player". TvhClient will try to keep up with the latest stable VLCKit version as soon as it's deemed stable.
-
-You can download the latest version of VLC from the App Store and select it, if you want to use the latest version instead of the built-in one.
-
 ## Timeshift support (both iOS and Apple TV versions)
 
 I'm sorry to say, but timeshift is not available in tvhclient. This is due to TvhClient using internally VLC, and VLC only supports HTTP streaming from tvheadend. The only way to support timeshift in Tvheadend is to use HTSP, the binary protocol custom made for tvheadend, which VLC does not support. 
@@ -17,9 +6,15 @@ In order to support timeshift, one of those two options will need to change. Whe
 
 More info at https://github.com/zipleen/tvheadend-iphone-client/issues/216
 
+## Video Playback
+
+VLCKit 3.0.2 (as of writing, VLC 3.0.2) is built-in as the "Internal Player". TvhClient will try to keep up with the latest stable VLCKit version as soon as it's deemed stable.
+
+You can download the latest version of VLC from the App Store and select it from the pop-up playback menu, if you want to use the latest version instead of the built-in one.
+
 ## Video Streaming Transcoding Support
 
-TvhClient 3.x supports choosing which streaming profile you want to view in. Transcoding support for tvheadend versions 3.5.xx is now completely removed (you should have upgraded to tvheadend 4.x by now anyway).
+TvhClient 3.x supports choosing which streaming profile you want to stream with. Transcoding support for tvheadend versions 3.5.xx is now completely removed (you should have upgraded to tvheadend 4.x by now anyway).
 
 ## Tvheadend User Permissions
 
