@@ -5,7 +5,7 @@
 
 ## Video Playback
 
-VLCKit 3.0.0aXX (as of writing, VLC 2.8.6) is built-in as the "Internal Player". TvhClient will try to keep up with the latest stable VLCKit version as soon as it's deemed stable.
+VLCKit 3.0.2 (as of writing, VLC 3.0.2) is built-in as the "Internal Player". TvhClient will try to keep up with the latest stable VLCKit version as soon as it's deemed stable.
 
 You can download the latest version of VLC from the App Store and select it, if you want to use the latest version instead of the built-in one.
 
@@ -14,6 +14,8 @@ You can download the latest version of VLC from the App Store and select it, if 
 I'm sorry to say, but timeshift is not available in tvhclient. This is due to TvhClient using internally VLC, and VLC only supports HTTP streaming from tvheadend. The only way to support timeshift in Tvheadend is to use HTSP, the binary protocol custom made for tvheadend, which VLC does not support. 
 
 In order to support timeshift, one of those two options will need to change. Whenever that does, timeshift will come to TvhClient.
+
+More info at https://github.com/zipleen/tvheadend-iphone-client/issues/216
 
 ## Video Streaming Transcoding Support
 
@@ -51,4 +53,3 @@ If you turn this option off, you'll loose all of this refreshing - but you won't
 ## What is Anonymous Statistics
 
 Some statistics are sent to Analytics regarding the usage of the app, if you don't want this enable you can turn this option off. The statistics that are being sent are: generic device information, time taken for getting network data, screens used. No personal data is ever transmitted. You can see what type of statistics are being collected by examining the source code.
-
