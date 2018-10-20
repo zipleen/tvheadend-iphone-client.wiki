@@ -18,3 +18,7 @@ This privacy policy was updated on 20 October 2018.
 ## Retention:
 * Crash traces and their associated identifiers are kept for 90 days.
 * Answers retains Installation UUID data for 90 days.
+
+# Contact
+
+If you wish to contact us, please do so by email tvhclient <at> gmail.com
