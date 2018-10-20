@@ -2,7 +2,7 @@
 
 This privacy policy was updated on 20 October 2018.
 
-* TvhClient for iOS and tvOS do not collect any sort of information of any kind because it only talks to servers controlled by the user.
+* TvhClient for iOS and tvOS do not personally collect any sort of information of any kind because it only talks to servers controlled by the user.
 * TvhClient uses Fabric to collect crash reports and has IP address collection disabled, thus the only collected information is done by Fabric (more details in https://docs.fabric.io/apple/fabric/data-privacy.html )
 
 
