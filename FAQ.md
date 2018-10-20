@@ -1,3 +1,5 @@
+## [Privacy Policy](https://github.com/zipleen/tvheadend-iphone-client/wiki/Privacy-Policy)
+
 ## Timeshift support (both iOS and Apple TV versions)
 
 I'm sorry to say, but timeshift is not available in tvhclient. This is due to TvhClient using internally VLC, and VLC only supports HTTP streaming from tvheadend. The only way to support timeshift in Tvheadend is to use HTSP, the binary protocol custom made for tvheadend, which VLC does not support. 
