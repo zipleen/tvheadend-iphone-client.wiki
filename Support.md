@@ -2,7 +2,7 @@ Thanks for trying my app. I hope you like it and find it useful!
 
 Consider [supporting me](https://github.com/zipleen/tvheadend-iphone-client/wiki/Support-Me) ( or [TVHeadend](https://tvheadend.org/projects/tvheadend) ) in order to keep this project free and alive. 
 
-- [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NA9MHNTAS25NA)
+- [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6DBJWV5LP36A)
 - There's also In App Purchases inside the iOS app if you want to donate that way
 
 ## FAQ
