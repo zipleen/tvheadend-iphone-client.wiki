@@ -12,7 +12,7 @@ Please take a moment to read the [FAQ](https://github.com/zipleen/tvheadend-ipho
 ## Problems, comments and requests
 
 If you find any issue with the app, have a general comment on it, or a request for new features, you can find me:
-- http://chat.tvhclient.com - live chat, like slack (but by gitter.im)
+- http://chat.tvhclient.com - live chat, by discord
 - you can also submit an issue on Github at https://github.com/zipleen/tvheadend-iphone-client/issues 
 
 #### Small footnote
