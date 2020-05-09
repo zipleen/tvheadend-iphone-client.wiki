@@ -6,7 +6,7 @@ It allows you to list channels, view channel's EPG, search for programs, schedul
 
 You can now download the app directly from the App Store!
 
-[![TvhClient](http://linkmaker.itunes.apple.com/htmlResources/assets/images/web/linkmaker/badge_appstore-lrg.png)](https://itunes.apple.com/gb/app/tvhclient/id638900112?mt=8&uo=4)
+[TvhClient on the App Store](https://itunes.apple.com/gb/app/tvhclient/id638900112?mt=8&uo=4)
 
 ## Wiki Pages
 
