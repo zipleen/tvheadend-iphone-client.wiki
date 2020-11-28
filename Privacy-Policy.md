@@ -1,5 +1,13 @@
 # Privacy Policy
 
+This privacy policy was updated on 28 November.
+
+* TvhClient for iOS and tvOS does not personally collect any sort of information of any kind because it only talks to servers controlled by the user.
+* No data is collected by any external library or company, except for the data collected by Apple from iOS.
+
+If you use the latest version of iOS and tvOS, the following section does not apply to you and it's here for historical purposes.
+
+# Previous Privacy Policy before July 2020
 This privacy policy was updated on 20 October 2018.
 
 * TvhClient for iOS and tvOS do not personally collect any sort of information of any kind because it only talks to servers controlled by the user.
