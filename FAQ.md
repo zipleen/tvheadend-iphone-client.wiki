@@ -1,5 +1,9 @@
 ## [Privacy Policy](https://github.com/zipleen/tvheadend-iphone-client/wiki/Privacy-Policy)
 
+## CarPlay audio doesn't work, it displays a blank page!
+
+Upgrade to 27.2. 27.0 does not work with CarPlay any longer.
+
 ## Timeshift support (both iOS and Apple TV versions)
 
 Supported as of iOS version 5.0.0 and tvOS 2.0.0
